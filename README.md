@@ -27,6 +27,7 @@ I work on browser testing tools and LLM reliability (open to work). 2026 CS grad
 | [Zeitaku](https://github.com/nancy6547/zeitaku) | Replaces hard-coded sleeps in Playwright tests with network-aware waits over CDP. Built after the Documenso #3445 analysis. |
 | [HalluGuard](https://github.com/nancy6547/halluguard) | Flags RAG answer sentences their sources don't support, using an NLI cross-encoder. |
 | [Kensa](https://github.com/nancy6547/kensa) | Metamorphic testing for RAG apps. |
+| [Shinrai](https://github.com/nancy6547/shinrai) | Tells you if an eval gain is real or luck (paired McNemar + bootstrap CI). [Live demo](https://nancy6547.github.io/shinrai/) |
 | [DocMind](https://github.com/nancy6547/docmind) | Question answering over PDFs, scanned ones included, with hybrid search. |
 | [Attention-Guard](https://github.com/nancy6547/attention-guard) | Learns your personal "drifting" pattern from activity and 20-minute check-ins, and nudges you when focus slips. Runs fully on-device. |
 
