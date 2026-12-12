@@ -4,12 +4,13 @@ I work on browser testing tools and LLM reliability (open to work). 2026 CS grad
 
 ### Open source
 
-17 PRs merged: 10 into Google's Puppeteer and Chrome DevTools MCP, 3 into Canonical's Pebble and ops (the Python framework for Juju charms), 1 into OpenSSF's Darnit, 1 into PipeCD, 1 into Hugging Face, 1 into Confident AI's DeepEval, a co-authored example in Instructor, plus bugs I found in Microsoft Playwright, Twenty and Documenso that their teams fixed.
+18 PRs merged: 10 into Google's Puppeteer and Chrome DevTools MCP, 3 into Canonical's Pebble and ops (the Python framework for Juju charms), 1 into OpenSSF's Darnit, 1 into Caeser, 1 into PipeCD, 1 into Hugging Face, 1 into Confident AI's DeepEval, a co-authored example in Instructor, plus bugs I found in Microsoft Playwright, Twenty and Documenso that their teams fixed.
 
 - **Puppeteer** · [#15587](https://github.com/puppeteer/puppeteer/pull/15587) WebSocket handshake timeout · [#15590](https://github.com/puppeteer/puppeteer/pull/15590) `setGeolocation(null)` clears the override · [#15595](https://github.com/puppeteer/puppeteer/pull/15595) `respond()` skips undefined headers on CDP · [#15697](https://github.com/puppeteer/puppeteer/pull/15697) BiDi `respond()`/`abort()` no longer reject for gone requests · [#15653](https://github.com/puppeteer/puppeteer/pull/15653) BiDi `respond()` lets `contentType` replace a content-type header · [#15728](https://github.com/puppeteer/puppeteer/pull/15728) BiDi `emulateTimezone('GMT')` no longer sends an empty timezone
 - **Chrome DevTools MCP** · [#3144](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3144) · [#3148](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3148) · [#3198](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3198) · [#3199](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3199) console, network and Lighthouse fixes
 - **Canonical ops** · [#2867](https://github.com/canonical/operator/pull/2867) exec checks keep `user-id`/`group-id` 0 (root) when Pebble layers are merged
 - **Canonical Pebble** · [#1158](https://github.com/canonical/pebble/pull/1158), [#1162](https://github.com/canonical/pebble/pull/1162) plans reject negative check thresholds and out-of-range TCP ports
+- **Caeser** · [#41](https://github.com/caeser-org/caeser/pull/41) first-investigation walkthrough for the Go CI investigation engine, from CI log to PR comment, no model credentials needed
 - **OpenSSF Darnit** · [#959](https://github.com/darnitdevorg/darnit/pull/959) fixed both GitHub Actions audit examples in the docs, which failed as written
 - **PipeCD** · [#7675](https://github.com/pipe-cd/pipecd/pull/7675) ECS images with both a tag and a digest keep a correct image name
 - **sentence-transformers** · [#4204](https://github.com/huggingface/sentence-transformers/pull/4204) PListMLE custom rank discount received a mask instead of ranks
