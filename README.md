@@ -4,7 +4,7 @@ I work on browser testing tools and LLM reliability (open to work). 2026 CS grad
 
 ### Open source
 
-22 PRs merged: 10 into Google's Puppeteer and Chrome DevTools MCP, 3 into Canonical's Pebble and ops (the Python framework for Juju charms), 1 into CNCF's Jaeger, 2 into Failproof AI, 1 into TraceRoot, 1 into OpenSSF's Darnit, 1 into Caeser, 1 into PipeCD, 1 into Hugging Face, 1 into Confident AI's DeepEval, a co-authored example in Instructor, plus bugs I found in Microsoft Playwright, Twenty and Documenso that their teams fixed.
+23 PRs merged: 10 into Google's Puppeteer and Chrome DevTools MCP, 3 into Canonical's Pebble and ops (the Python framework for Juju charms), 1 into CNCF's Jaeger, 2 into Failproof AI, 1 into TraceRoot, 1 into OpenSSF's Darnit, 1 into Caeser, 1 into PipeCD, 1 into Hugging Face, 1 into Confident AI's DeepEval, a co-authored example in Instructor, plus bugs I found in Microsoft Playwright, Twenty and Documenso that their teams fixed.
 
 - **Puppeteer** · [#15587](https://github.com/puppeteer/puppeteer/pull/15587) WebSocket handshake timeout · [#15590](https://github.com/puppeteer/puppeteer/pull/15590) `setGeolocation(null)` clears the override · [#15595](https://github.com/puppeteer/puppeteer/pull/15595) `respond()` skips undefined headers on CDP · [#15697](https://github.com/puppeteer/puppeteer/pull/15697) BiDi `respond()`/`abort()` no longer reject for gone requests · [#15653](https://github.com/puppeteer/puppeteer/pull/15653) BiDi `respond()` lets `contentType` replace a content-type header · [#15728](https://github.com/puppeteer/puppeteer/pull/15728) BiDi `emulateTimezone('GMT')` no longer sends an empty timezone
 - **Chrome DevTools MCP** · [#3144](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3144) · [#3148](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3148) · [#3198](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3198) · [#3199](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3199) console, network and Lighthouse fixes
@@ -23,6 +23,7 @@ I work on browser testing tools and LLM reliability (open to work). 2026 CS grad
 - **Documenso** · reported [#3445](https://github.com/documenso/documenso/issues/3445), ~26 redundant `waitForTimeout` calls (~27.5 s of fixed sleep) found by parsing the E2E suite with the TypeScript Compiler API, fixed in [#3536](https://github.com/documenso/documenso/pull/3536)
 - **XERJ Corpus Hub** · my #3199 fix is indexed as a [contributor corpus](https://hub.xerj.org/contributors/nancy6547), a reference library AI coding agents search before writing code
 - **Twenty (YC)** · reported [#28342](https://github.com/twentyhq/twenty/issues/28342) with the root cause; Twenty’s co-founder Charles Bochet wrote and merged the fix [#28421](https://github.com/twentyhq/twenty/pull/28421)
+- - **Failproof AI** — [#1213](https://github.com/failproofai/failproofai/pull/1213), [#1215](https://github.com/failproofai/failproofai/pull/1215), [#1219](https://github.com/FailproofAI/failproofai/pull/1219) — merged contributions to the project.
 
 ### Projects
 
