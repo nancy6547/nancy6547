@@ -23,7 +23,9 @@ I work on browser testing tools and LLM reliability (open to work). 2026 CS grad
 - **Documenso** · reported [#3445](https://github.com/documenso/documenso/issues/3445), ~26 redundant `waitForTimeout` calls (~27.5 s of fixed sleep) found by parsing the E2E suite with the TypeScript Compiler API, fixed in [#3536](https://github.com/documenso/documenso/pull/3536)
 - **XERJ Corpus Hub** · my #3199 fix is indexed as a [contributor corpus](https://hub.xerj.org/contributors/nancy6547), a reference library AI coding agents search before writing code
 - **Twenty (YC)** · reported [#28342](https://github.com/twentyhq/twenty/issues/28342) with the root cause; Twenty’s co-founder Charles Bochet wrote and merged the fix [#28421](https://github.com/twentyhq/twenty/pull/28421)
-- - **Failproof AI** — [#1213](https://github.com/failproofai/failproofai/pull/1213), [#1215](https://github.com/failproofai/failproofai/pull/1215), [#1219](https://github.com/FailproofAI/failproofai/pull/1219) — merged contributions to the project.
+- **Failproof AI** — [#1213](https://github.com/failproofai/failproofai/pull/1213),
+                    - [#1215](https://github.com/failproofai/failproofai/pull/1215),
+                    - [#1219](https://github.com/FailproofAI/failproofai/pull/1219)
 
 ### Projects
 
